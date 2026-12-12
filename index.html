@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Song Tournament Survey</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="container">
+    <header>
+      <h1>Song Tournament</h1>
+      <p>Vote for your favourite song in each matchup.</p>
+    </header>
+
+    <section class="profile-card">
+      <h2>Participant details</h2>
+
+      <label for="name">Your name</label>
+      <input
+        id="name"
+        type="text"
+        maxlength="80"
+        placeholder="Enter your name"
+        autocomplete="name"
+      >
+
+      <button id="saveNameBtn">Save name</button>
+      <p id="profileMessage" role="status"></p>
+    </section>
+
+    <section>
+      <h2>Tournament progress</h2>
+      <div id="progress"></div>
+    </section>
+
+    <section>
+      <h2>Available matches</h2>
+      <p id="message" role="status"></p>
+      <div id="matches"></div>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

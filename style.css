@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: #f3f5f9;
+  color: #20283a;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+h1 {
+  color: #243b70;
+}
+
+section {
+  margin-bottom: 24px;
+}
+
+.profile-card,
+.match-card,
+.progress-card {
+  background: white;
+  border: 1px solid #e1e5ed;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #bbc4d3;
+  border-radius: 7px;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+button {
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 7px;
+  background: #294f9b;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #929bad;
+  cursor: not-allowed;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  margin: 10px 0;
+  border: 1px solid #dce2ec;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.option input {
+  width: 18px;
+  height: 18px;
+}
+
+.match-card h3 {
+  margin-top: 0;
+  color: #243b70;
+}
+
+.muted {
+  color: #626d7e;
+  font-size: 14px;
+}
+
+#profileMessage,
+#message {
+  color: #9b3030;
+  overflow-wrap: anywhere;
+}
+
+.progress-card p {
+  margin-bottom: 0;
+}
